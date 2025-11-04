@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>South America Journey Map — Feb 2026</title>
+  <style>
+    :root{
+      --ink:#23303d; --muted:#64748b; --accent:#0f3d74; --ba:#d946ef; --scl:#22c55e; --panel:#ffffff; --bg:#f6f8fb; --grid:#e5e7eb;
+    }
+    html,body{margin:0;padding:0;background:var(--bg);color:var(--ink);font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, Noto Sans, Helvetica Neue, Arial, "Apple Color Emoji", "Segoe UI Emoji";}
+    .wrap{max-width:1100px;margin:32px auto;padding:0 20px;}
+    .card{background:var(--panel);border:1px solid var(--grid);border-radius:14px;box-shadow:0 4px 16px rgba(0,0,0,.04)}
+    h1{margin:0 0 6px;font-size:clamp(22px,3.2vw,34px);color:var(--accent)}
+    .sub{color:var(--muted);margin:0 0 18px}
+    .legend{display:flex;gap:14px;flex-wrap:wrap;margin:12px 0 20px}
+    .chip{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--grid);padding:6px 10px;border-radius:999px;background:#fff;color:var(--muted);font-size:14px}
+    .dot{width:10px;height:10px;border-radius:50%}
+    .ba{background:var(--ba)}
+    .scl{background:var(--scl)}
+    .fest{background:#f59e0b}
+    .food{background:#ef4444}
+    .art{background:#3b82f6}
+    .nature{background:#10b981}
+
+    /* Journey grid */
+    .journey{display:grid;grid-template-columns: 1fr 6px 1fr;gap:0 22px;position:relative}
+    .rail{background:linear-gradient(#9ca3af 14px, transparent 14px) left top/2px 28px repeat-y, linear-gradient(#9ca3af 14px, transparent 14px) right top/2px 28px repeat-y; width:6px; background-clip:content-box; padding:0 2px}
+    .node{position:relative;margin:0 0 22px}
+    .node .pin{position:absolute;left:-34px;top:6px;width:14px;height:14px;border-radius:50%;box-shadow:0 0 0 3px #fff}
+    .node .pin.ba{background:var(--ba)}
+    .node .pin.scl{background:var(--scl)}
+    .node h3{margin:0 0 6px;font-size:18px}
+    .node .date{font-weight:600;color:#0b1220}
+    .node .city{font-weight:700}
+    .node .tags{display:flex;gap:6px;flex-wrap:wrap;margin-top:6px}
+    .tag{font-size:12px;color:#0b1220;background:#eef2ff;border:1px solid #e5e7eb;border-radius:999px;padding:3px 8px}
+    .pill{font-size:12px;border-radius:8px;padding:2px 6px;color:#fff}
+    .pill.fest{background:#f59e0b}
+    .pill.art{background:#3b82f6}
+    .pill.food{background:#ef4444}
+    .pill.nature{background:#10b981}
+
+    .panel{border:1px solid var(--grid);background:#fff;border-radius:12px;padding:12px}
+    .panel ul{margin:8px 0 0 18px}
+    .panel li{margin:4px 0}
+
+    .split{display:grid;grid-template-columns: repeat(2,1fr); gap:16px}
+    @media (max-width: 860px){
+      .journey{grid-template-columns:1fr;gap:0}
+      .rail{display:none}
+      .split{grid-template-columns:1fr}
+      .node .pin{left:auto;right:auto}
+    }
+    a{color:#0b5ed7;text-decoration:none}
+    a:hover{text-decoration:underline}
+    .foot{color:var(--muted);font-size:13px;margin-top:14px}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <h1>South America Journey Map — 14–23 Feb 2026</h1>
+      <p class="sub">Weaving Buenos Aires’ <strong>Carnaval Porteño</strong> into a relaxed arc of art, food, wine and coast — finishing in Santiago.</p>
+      <div class="legend">
+        <span class="chip"><span class="dot ba"></span> Buenos Aires (14–20 Feb)</span>
+        <span class="chip"><span class="dot scl"></span> Santiago (20–23 Feb)</span>
+        <span class="chip"><span class="dot fest"></span> Festival</span>
+        <span class="chip"><span class="dot art"></span> Art & Culture</span>
+        <span class="chip"><span class="dot food"></span> Food & Wine</span>
+        <span class="chip"><span class="dot nature"></span> Nature</span>
+      </div>
+    </header>
+
+    <section class="card" style="padding:18px 18px 8px; margin-bottom:24px">
+      <div class="journey">
+        <!-- Column Left (odd days) -->
+        <div>
+          <article class="node">
+            <span class="pin ba"></span>
+            <h3><span class="date">Sat 14</span> · <span class="city">Buenos Aires</span> <span class="pill fest">Carnaval</span></h3>
+            <div class="panel">
+              <ul>
+                <li><strong>Arrival & ease-in:</strong> Palermo stroll, café crawl.</li>
+                <li><strong>Evening:</strong> <em>Corso</em> in <strong>Palermo / Villa Crespo</strong> (family-friendly warm‑up).</li>
+                <li><strong>Dinner:</strong> Don Julio or Lo de Jesús.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="node">
+            <span class="pin ba"></span>
+            <h3><span class="date">Mon 16</span> · <span class="city">Buenos Aires</span> <span class="pill fest">Carnaval</span></h3>
+            <div class="panel">
+              <ul>
+                <li><strong>AM:</strong> Recoleta Cemetery & artisans’ feria.</li>
+                <li><strong>PM:</strong> Bosques de Palermo / Japanese Garden (cool off).</li>
+                <li><strong>Evening:</strong> <em>Corso</em> in <strong>Barracas</strong> (Afro‑Argentine roots). Dinner at El Obrero.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="node">
+            <span class="pin ba"></span>
+            <h3><span class="date">Wed 18</span> · <span class="city">Buenos Aires</span></h3>
+            <div class="panel">
+              <ul>
+                <li><strong>Day:</strong> <strong>San Antonio de Areco</strong> estancia — silversmiths & asado under ombú trees.</li>
+                <li><strong>Evening:</strong> Gelato stroll in Recoleta.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="node">
+            <span class="pin ba"></span>
+            <h3><span class="date">Fri 20</span> · <span class="city">Buenos Aires</span></h3>
+            <div class="panel">
+              <ul>
+                <li><strong>Day trip:</strong> Ferry to <strong>Colonia del Sacramento</strong> (Uruguay) · riverside lunch.</li>
+                <li><strong>Return:</strong> Sunset ferry, light Palermo dinner.</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+
+        <!-- Middle Rail -->
+        <div class="rail" aria-hidden="true"></div>
+
+        <!-- Column Right (even days) -->
+        <div>
+          <article class="node">
+            <span class="pin ba"></span>
+            <h3><span class="date">Sun 15</span> · <span class="city">Buenos Aires</span> <span class="pill fest">Carnaval</span></h3>
+            <div class="panel">
+              <ul>
+                <li><strong>AM:</strong> San Telmo antiques fair & tango buskers.</li>
+                <li><strong>PM:</strong> Museum / siesta window.</li>
+                <li><strong>Evening:</strong> <em>Corso</em> in <strong>Boedo / San Cristóbal</strong> (murga heartland). Dinner at Café Margot.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="node">
+            <span class="pin ba"></span>
+            <h3><span class="date">Tue 17</span> · <span class="city">Buenos Aires</span> <span class="pill fest">Carnaval</span></h3>
+            <div class="panel">
+              <ul>
+                <li><strong>Day:</strong> Tigre Delta boats · Puerto de Frutos.</li>
+                <li><strong>Evening finale:</strong> <em>Corso</em> in <strong>Caballito / Flores</strong> (big drumlines, fireworks).</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="node">
+            <span class="pin ba"></span>
+            <h3><span class="date">Thu 19</span> · <span class="city">Buenos Aires</span></h3>
+            <div class="panel">
+              <ul>
+                <li><strong>AM:</strong> Street‑art walk (Barracas / La Boca) with local artist.</li>
+                <li><strong>PM:</strong> Galleries & café time.</li>
+                <li><strong>Evening:</strong> Closed‑door dinner (<em>puerta cerrada</em>) — shared table.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="node">
+            <span class="pin scl"></span>
+            <h3><span class="date">Sat 21</span> · <span class="city">Santiago</span></h3>
+            <div class="panel">
+              <ul>
+                <li><strong>Arrive:</strong> Check‑in Lastarria/Bellavista.</li>
+                <li><strong>PM:</strong> MAVI galleries · Cerro Santa Lucía at twilight.</li>
+                <li><strong>Dinner:</strong> Bocanáriz wine bar.</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="split">
+      <div class="card panel">
+        <h3 style="margin-top:0">Sun 22 · Santiago — Options</h3>
+        <ul>
+          <li><span class="pill food">Wine</span> Casablanca Valley — 2 boutique wineries · picnic among vines.</li>
+          <li><span class="pill fest">Festival</span> Viña del Mar opening night buzz (optional seats).</li>
+        </ul>
+      </div>
+      <div class="card panel">
+        <h3 style="margin-top:0">Mon 23 · Santiago — Choose Your Ending</h3>
+        <ul>
+          <li><span class="pill nature">Nature</span> Cajón del Maipo — canyon walk + thermal soak.</li>
+          <li><span class="pill art">Coast & Art</span> Valparaíso — murals, funiculars, Neruda’s house · seafood lunch.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="card panel" style="margin-top:18px">
+      <h3 style="margin-top:0">Light Booking Checklist</h3>
+      <ul>
+        <li>Areco estancia day · Colonia ferry · Casablanca wine tour · closed‑door dinner (BA).</li>
+        <li>Dinner tables in Boedo/Barracas on Carnival nights; taxi pick‑ups for Barracas/La Boca.</li>
+        <li>Optional: Viña del Mar Festival seats (22–27 Feb).</li>
+      </ul>
+      <p class="foot">Tip: Ask your hotel each morning which <em>corso</em> is most active that night — schedules are published close to the date.</p>
+    </section>
+
+    <footer class="foot">This journey map is designed for on‑phone use: big tap targets, short bullets, and a clear left‑to‑right flow from Carnival to coast.</footer>
+  </div>
+</body>
+</html>
